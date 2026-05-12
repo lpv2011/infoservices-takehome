@@ -1,0 +1,20 @@
+[
+  {
+    "evidence_summary": "Repeated failed logons followed by successful remote logon to multiple hosts.",
+    "likely_mitre": [
+      "T1078",
+      "T1021",
+      "T1110"
+    ],
+    "analyst_summary": "Possible credential misuse leading to lateral movement."
+  },
+  {
+    "evidence_summary": "Encoded PowerShell execution followed by DNS request to unusual update-themed domain and high outbound bytes.",
+    "likely_mitre": [
+      "T1059",
+      "T1105",
+      "T1041"
+    ],
+    "analyst_summary": "Possible command execution followed by C2 or exfiltration."
+  }
+]

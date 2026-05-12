@@ -1,0 +1,43 @@
+project:
+  name: ai-soc-lab
+  random_seed: 42
+
+paths:
+  data_dir: data/processed
+  outputs_dir: outputs
+  models_dir: models
+  indexes_dir: indexes
+  prompts_dir: prompts
+
+files:
+  auth: auth_sample.csv
+  process: proc_sample.csv
+  flows: flows_sample.csv
+  dns: dns_sample.csv
+  labels: redteam_labels.csv
+  mitre: mitre_techniques.json
+  analyst_notes: analyst_notes.md
+  triage_examples: triage_examples.json
+
+ml:
+  model_type: random_forest
+  threshold: 0.45
+  test_size: 0.35
+  n_estimators: 300
+  max_depth: 8
+  class_weight: balanced
+
+retrieval:
+  method: tfidf
+  max_features: 5000
+  top_k: 5
+
+triage:
+  min_score_for_triage: 0.45
+  default_confidence_floor: 0.5
+  high_severity_threshold: 0.8
+  medium_severity_threshold: 0.55
+
+incidents:
+  time_window_seconds: 7200
+  min_confidence: 0.5

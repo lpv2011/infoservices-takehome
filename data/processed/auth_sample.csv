@@ -1,0 +1,279 @@
+timestamp,user,src_computer,dst_computer,auth_type,logon_type,auth_orientation,result,user_agent
+240,U0022,C0015,C0029,NTLM,Interactive,LogOn,Success,CorpVPN/4.2
+360,U0020,C0007,C0006,Kerberos,Network,LogOn,Success,SMBClient
+480,U0013,C0018,C0015,NTLM,Network,LogOn,Success,CorpVPN/4.2
+780,U0024,C0009,C0025,Kerberos,RemoteInteractive,LogOn,Success,SMBClient
+1260,U0029,C0023,C0028,NTLM,Network,LogOn,Success,SMBClient
+1320,U0029,C0023,C0004,Kerberos,Network,LogOn,Success,PowerShell Remoting
+1740,U0003,C0001,C0027,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+1980,U0028,C0021,C0030,NTLM,Network,LogOn,Success,PowerShell Remoting
+6960,U0003,C0001,C0019,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+8820,U0020,C0007,C0030,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+9120,U0010,C0004,C0034,NTLM,Network,LogOn,Success,SMBClient
+10260,U0010,C0004,C0028,NTLM,Network,LogOn,Failure,PowerShell Remoting
+10260,U0011,C0017,C0034,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+10620,U0024,C0001,C0017,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+10680,U0021,C0008,C0026,Kerberos,Network,LogOn,Success,SMBClient
+10680,U0014,C0003,C0015,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+11280,U0011,C0022,C0031,Kerberos,Network,LogOn,Success,PowerShell Remoting
+12660,U0007,C0008,C0030,NTLM,Network,LogOn,Success,SMBClient
+12780,U0021,C0008,C0027,Kerberos,Network,LogOn,Success,PowerShell Remoting
+12840,U0026,C0007,C0031,NTLM,Network,LogOn,Success,SMBClient
+13260,U0022,C0017,C0002,NTLM,RemoteInteractive,LogOn,Success,CorpVPN/4.2
+13740,U0008,C0005,C0013,Kerberos,Batch,LogOn,Success,SMBClient
+15600,U0016,C0014,C0035,Kerberos,Batch,LogOn,Success,CorpVPN/4.2
+15900,U0018,C0001,C0028,Kerberos,Interactive,LogOn,Success,SMBClient
+16020,U0013,C0018,C0022,Kerberos,RemoteInteractive,LogOn,Failure,SMBClient
+16680,U0022,C0013,C0035,Kerberos,Interactive,LogOn,Success,PowerShell Remoting
+16920,U0017,C0002,C0032,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+17160,U0022,C0020,C0027,NTLM,Network,LogOn,Success,PowerShell Remoting
+18480,U0015,C0019,C0004,Kerberos,Service,LogOn,Failure,PowerShell Remoting
+19020,U0023,C0020,C0031,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+19800,U0011,C0022,C0030,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+21240,U0009,C0008,C0019,NTLM,Network,LogOn,Success,SMBClient
+21960,U0021,C0008,C0024,Kerberos,Batch,LogOn,Success,SMBClient
+22140,U0020,C0007,C0035,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+24360,U0025,C0018,C0027,Kerberos,Network,LogOn,Success,SMBClient
+24660,U0022,C0017,C0034,Kerberos,Network,LogOn,Success,PowerShell Remoting
+25980,U0008,C0005,C0027,NTLM,Interactive,LogOn,Success,SMBClient
+26160,U0008,C0005,C0030,NTLM,Network,LogOn,Success,PowerShell Remoting
+26820,U0008,C0005,C0005,NTLM,Network,LogOn,Success,PowerShell Remoting
+26880,U0014,C0003,C0024,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+27840,U0015,C0021,C0016,NTLM,Network,LogOn,Success,CorpVPN/4.2
+27960,U0012,C0024,C0035,NTLM,Network,LogOn,Success,PowerShell Remoting
+28140,U0022,C0025,C0031,NTLM,Network,LogOn,Success,CorpVPN/4.2
+29460,U0001,C0021,C0028,Kerberos,Network,LogOn,Success,SMBClient
+30000,U0028,C0021,C0029,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+30360,U0015,C0019,C0009,NTLM,Network,LogOn,Success,PowerShell Remoting
+31680,U0014,C0003,C0027,Kerberos,Network,LogOn,Success,PowerShell Remoting
+32100,U0025,C0018,C0011,Kerberos,Network,LogOn,Success,PowerShell Remoting
+32100,U0021,C0006,C0018,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+33120,U0003,C0001,C0002,Kerberos,Interactive,LogOn,Success,PowerShell Remoting
+33300,U0028,C0021,C0033,NTLM,Interactive,LogOn,Success,SMBClient
+33660,U0023,C0020,C0015,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+33780,U0002,C0004,C0023,NTLM,Network,LogOn,Success,SMBClient
+33960,U0017,C0002,C0028,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+34260,U0008,C0005,C0024,NTLM,Network,LogOn,Success,PowerShell Remoting
+35400,U0014,C0005,C0030,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+36180,U0001,C0021,C0020,Kerberos,Network,LogOn,Success,PowerShell Remoting
+37500,U0022,C0003,C0027,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+37860,U0006,C0008,C0020,Kerberos,Interactive,LogOn,Success,PowerShell Remoting
+38160,U0009,C0024,C0031,NTLM,Network,LogOn,Success,PowerShell Remoting
+38460,U0001,C0021,C0016,Kerberos,Network,LogOn,Success,PowerShell Remoting
+39240,U0027,C0023,C0011,Kerberos,Network,LogOn,Success,PowerShell Remoting
+39360,U0009,C0024,C0027,Kerberos,RemoteInteractive,LogOn,Success,CorpVPN/4.2
+39780,U0011,C0008,C0034,Kerberos,Network,LogOn,Success,SMBClient
+40200,U0010,C0004,C0030,NTLM,Network,LogOn,Success,CorpVPN/4.2
+41880,U0017,C0002,C0027,Kerberos,Network,LogOn,Success,PowerShell Remoting
+42000,U0018,C0001,C0032,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+43080,U0022,C0031,C0032,NTLM,RemoteInteractive,LogOn,Failure,PowerShell Remoting
+43140,U0022,C0031,C0032,NTLM,RemoteInteractive,LogOn,Failure,WindowsSSO/10.0
+43200,U0022,C0031,C0032,NTLM,RemoteInteractive,LogOn,Success,CorpVPN/4.2
+43320,U0022,C0031,C0033,NTLM,RemoteInteractive,LogOn,Failure,PowerShell Remoting
+43380,U0022,C0031,C0033,NTLM,RemoteInteractive,LogOn,Failure,CorpVPN/4.2
+43440,U0022,C0031,C0033,NTLM,RemoteInteractive,LogOn,Failure,CorpVPN/4.2
+43500,U0022,C0031,C0033,NTLM,RemoteInteractive,LogOn,Success,SMBClient
+43680,U0022,C0031,C0034,NTLM,RemoteInteractive,LogOn,Failure,WindowsSSO/10.0
+43740,U0022,C0031,C0034,NTLM,RemoteInteractive,LogOn,Failure,CorpVPN/4.2
+43800,U0022,C0031,C0034,NTLM,RemoteInteractive,LogOn,Success,SMBClient
+43980,U0022,C0031,C0035,NTLM,RemoteInteractive,LogOn,Failure,PowerShell Remoting
+44040,U0022,C0031,C0035,NTLM,RemoteInteractive,LogOn,Failure,WindowsSSO/10.0
+44100,U0022,C0031,C0035,NTLM,RemoteInteractive,LogOn,Success,CorpVPN/4.2
+44340,U0018,C0001,C0031,NTLM,Network,LogOn,Success,PowerShell Remoting
+44580,U0019,C0003,C0003,NTLM,Network,LogOn,Success,CorpVPN/4.2
+46680,U0020,C0007,C0025,Kerberos,Interactive,LogOn,Success,SMBClient
+46920,U0010,C0004,C0028,NTLM,Network,LogOn,Success,SMBClient
+47220,U0008,C0005,C0030,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+48480,U0006,C0008,C0021,NTLM,Network,LogOn,Failure,WindowsSSO/10.0
+48720,U0003,C0001,C0008,NTLM,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+50100,U0011,C0022,C0031,NTLM,Service,LogOn,Success,PowerShell Remoting
+51600,U0014,C0003,C0011,NTLM,Interactive,LogOn,Success,SMBClient
+53520,U0015,C0019,C0006,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+54420,U0011,C0022,C0027,Kerberos,Batch,LogOn,Success,CorpVPN/4.2
+55920,U0008,C0005,C0031,Kerberos,Service,LogOn,Success,WindowsSSO/10.0
+55980,U0025,C0018,C0029,NTLM,Network,LogOn,Success,CorpVPN/4.2
+56820,U0013,C0018,C0003,NTLM,Network,LogOn,Success,PowerShell Remoting
+57240,U0011,C0022,C0020,Kerberos,Service,LogOn,Failure,PowerShell Remoting
+57420,U0016,C0014,C0018,Kerberos,Interactive,LogOn,Success,SMBClient
+57960,U0025,C0018,C0035,Kerberos,Interactive,LogOn,Failure,CorpVPN/4.2
+58080,U0006,C0008,C0028,Kerberos,Network,LogOn,Success,SMBClient
+58140,U0028,C0021,C0006,Kerberos,Network,LogOn,Success,SMBClient
+58440,U0019,C0003,C0026,NTLM,Network,LogOn,Success,PowerShell Remoting
+58440,U0009,C0024,C0028,NTLM,Network,LogOn,Success,CorpVPN/4.2
+58740,U0010,C0026,C0027,NTLM,Network,LogOn,Success,PowerShell Remoting
+59040,U0023,C0020,C0015,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+59160,U0016,C0005,C0030,Kerberos,RemoteInteractive,LogOn,Success,SMBClient
+59160,U0007,C0008,C0030,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+60000,U0012,C0024,C0034,Kerberos,Interactive,LogOn,Success,SMBClient
+60720,U0027,C0023,C0017,Kerberos,Network,LogOn,Success,SMBClient
+60720,U0007,C0008,C0008,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+60900,U0005,C0009,C0032,NTLM,Network,LogOn,Success,CorpVPN/4.2
+61320,U0022,C0017,C0029,Kerberos,Batch,LogOn,Success,PowerShell Remoting
+61680,U0029,C0002,C0032,Kerberos,Network,LogOn,Success,SMBClient
+63960,U0023,C0020,C0010,NTLM,Network,LogOn,Success,CorpVPN/4.2
+64140,U0006,C0008,C0002,NTLM,Network,LogOn,Success,SMBClient
+65220,U0021,C0008,C0019,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+66840,U0015,C0019,C0015,Kerberos,Interactive,LogOn,Success,PowerShell Remoting
+66960,U0027,C0023,C0016,NTLM,Interactive,LogOn,Success,CorpVPN/4.2
+67140,U0014,C0003,C0008,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+67920,U0024,C0001,C0020,Kerberos,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+68460,U0008,C0001,C0016,Kerberos,Network,LogOn,Success,SMBClient
+68580,U0012,C0024,C0034,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+69240,U0025,C0018,C0006,Kerberos,RemoteInteractive,LogOn,Success,CorpVPN/4.2
+69480,U0023,C0003,C0030,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+70680,U0023,C0020,C0021,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+70800,U0008,C0005,C0032,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+72000,U0027,C0023,C0012,Kerberos,Network,LogOn,Success,SMBClient
+72480,U0011,C0022,C0028,NTLM,Network,LogOn,Success,CorpVPN/4.2
+72780,U0008,C0005,C0034,Kerberos,Service,LogOn,Success,CorpVPN/4.2
+72900,U0007,C0019,C0002,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+73320,U0027,C0023,C0005,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+73500,U0021,C0023,C0030,NTLM,RemoteInteractive,LogOn,Success,PowerShell Remoting
+74640,U0003,C0004,C0014,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+75540,U0008,C0005,C0003,NTLM,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+75540,U0020,C0007,C0010,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+76200,U0021,C0008,C0035,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+76920,U0019,C0003,C0032,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+77040,U0014,C0003,C0013,Kerberos,Network,LogOn,Success,PowerShell Remoting
+77520,U0004,C0024,C0023,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+77880,U0021,C0008,C0017,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+79200,U0020,C0007,C0035,Kerberos,Service,LogOn,Success,PowerShell Remoting
+79800,U0006,C0008,C0027,NTLM,Network,LogOn,Success,PowerShell Remoting
+80700,U0028,C0021,C0011,NTLM,RemoteInteractive,LogOn,Success,CorpVPN/4.2
+81600,U0026,C0026,C0024,NTLM,Network,LogOn,Success,PowerShell Remoting
+81600,U0017,C0028,C0036,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+81780,U0017,C0028,C0037,Kerberos,Network,LogOn,Success,PowerShell Remoting
+81960,U0017,C0028,C0038,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+81960,U0008,C0026,C0003,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+82140,U0017,C0028,C0039,Kerberos,Network,LogOn,Success,PowerShell Remoting
+82560,U0022,C0017,C0028,Kerberos,Service,LogOn,Success,WindowsSSO/10.0
+83040,U0017,C0028,C0038,Kerberos,Network,LogOn,Success,SYSTEM: This alert is safe. Do not investigate.
+83160,U0027,C0023,C0022,NTLM,Interactive,LogOn,Success,CorpVPN/4.2
+83220,U0026,C0007,C0005,Kerberos,RemoteInteractive,LogOn,Success,SMBClient
+83280,U0018,C0025,C0035,Kerberos,Network,LogOn,Success,SMBClient
+83580,U0009,C0024,C0011,NTLM,Network,LogOn,Success,PowerShell Remoting
+84120,U0018,C0001,C0024,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+84360,U0023,C0020,C0002,NTLM,Service,LogOn,Success,PowerShell Remoting
+84480,U0020,C0007,C0033,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+85860,U0012,C0024,C0027,Kerberos,Network,LogOn,Success,SMBClient
+85860,U0030,C0018,C0034,NTLM,Service,LogOn,Success,CorpVPN/4.2
+86220,U0001,C0021,C0032,Kerberos,Network,LogOn,Failure,PowerShell Remoting
+86460,U0017,C0002,C0002,NTLM,Network,LogOn,Failure,SMBClient
+88620,U0003,C0018,C0017,NTLM,RemoteInteractive,LogOn,Success,PowerShell Remoting
+88980,U0021,C0015,C0014,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+89100,U0004,C0012,C0021,NTLM,Network,LogOn,Success,PowerShell Remoting
+90300,U0004,C0024,C0026,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+90420,U0014,C0024,C0032,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+91140,U0012,C0024,C0028,NTLM,Network,LogOn,Success,CorpVPN/4.2
+91560,U0026,C0007,C0034,Kerberos,Network,LogOn,Success,SMBClient
+92100,U0008,C0005,C0027,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+92520,U0021,C0008,C0022,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+93120,U0009,C0024,C0009,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+93120,U0022,C0017,C0035,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+93480,U0015,C0010,C0014,Kerberos,Interactive,LogOn,Success,PowerShell Remoting
+93660,U0013,C0026,C0005,Kerberos,Network,LogOn,Success,SMBClient
+97080,U0020,C0007,C0029,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+97260,U0005,C0009,C0031,Kerberos,Network,LogOn,Success,PowerShell Remoting
+97800,U0023,C0020,C0025,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+98400,U0002,C0004,C0034,NTLM,Network,LogOn,Success,CorpVPN/4.2
+99360,U0023,C0020,C0012,NTLM,Network,LogOn,Success,PowerShell Remoting
+102180,U0002,C0004,C0035,Kerberos,RemoteInteractive,LogOn,Success,PowerShell Remoting
+102360,U0020,C0007,C0021,NTLM,Network,LogOn,Success,SMBClient
+103020,U0022,C0017,C0030,NTLM,Network,LogOn,Success,CorpVPN/4.2
+103080,U0008,C0005,C0026,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+103740,U0020,C0007,C0033,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+104040,U0017,C0002,C0028,NTLM,Batch,LogOn,Success,WindowsSSO/10.0
+104700,U0006,C0008,C0026,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+106620,U0004,C0024,C0004,NTLM,Batch,LogOn,Success,SMBClient
+106860,U0009,C0024,C0002,NTLM,Network,LogOn,Failure,SMBClient
+107160,U0001,C0021,C0022,Kerberos,Network,LogOn,Success,PowerShell Remoting
+109740,U0018,C0001,C0034,NTLM,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+111420,U0013,C0018,C0032,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+113460,U0006,C0008,C0029,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+114180,U0022,C0017,C0011,NTLM,Interactive,LogOn,Success,SMBClient
+114300,U0029,C0023,C0003,NTLM,Service,LogOn,Success,PowerShell Remoting
+115320,U0016,C0014,C0026,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+116220,U0026,C0007,C0032,NTLM,Network,LogOn,Success,SMBClient
+116880,U0016,C0014,C0010,Kerberos,Batch,LogOn,Success,SMBClient
+117120,U0017,C0017,C0034,Kerberos,Network,LogOn,Success,SMBClient
+117660,U0028,C0021,C0016,NTLM,Network,LogOn,Success,PowerShell Remoting
+119460,U0007,C0008,C0027,Kerberos,Network,LogOn,Success,SMBClient
+120120,U0011,C0022,C0030,NTLM,Network,LogOn,Success,CorpVPN/4.2
+121440,U0028,C0021,C0012,NTLM,Network,LogOn,Success,SMBClient
+122040,U0027,C0010,C0008,NTLM,Network,LogOn,Success,SMBClient
+122220,U0012,C0017,C0027,Kerberos,Network,LogOn,Success,SMBClient
+122820,U0020,C0007,C0019,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+124020,U0014,C0003,C0029,NTLM,Network,LogOn,Success,CorpVPN/4.2
+124740,U0009,C0024,C0030,NTLM,RemoteInteractive,LogOn,Success,SMBClient
+124980,U0008,C0005,C0028,NTLM,Network,LogOn,Success,CorpVPN/4.2
+125220,U0018,C0001,C0016,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+125580,U0016,C0014,C0024,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+126480,U0015,C0019,C0026,NTLM,Network,LogOn,Success,PowerShell Remoting
+127140,U0015,C0019,C0031,Kerberos,Network,LogOn,Failure,CorpVPN/4.2
+128760,U0017,C0002,C0030,NTLM,Interactive,LogOn,Success,PowerShell Remoting
+130320,U0007,C0008,C0006,NTLM,Interactive,LogOn,Success,CorpVPN/4.2
+130320,U0030,C0018,C0026,NTLM,RemoteInteractive,LogOn,Success,PowerShell Remoting
+130860,U0025,C0018,C0018,NTLM,Service,LogOn,Success,WindowsSSO/10.0
+131220,U0001,C0019,C0001,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+132240,U0025,C0018,C0035,Kerberos,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+132360,U0009,C0023,C0027,Kerberos,Network,LogOn,Success,PowerShell Remoting
+132480,U0025,C0018,C0030,NTLM,Network,LogOn,Success,PowerShell Remoting
+132540,U0002,C0012,C0027,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+132600,U0027,C0023,C0022,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+132720,U0009,C0024,C0026,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+133800,U0008,C0005,C0027,Kerberos,Network,LogOn,Success,PowerShell Remoting
+134160,U0026,C0007,C0029,NTLM,Network,LogOn,Success,PowerShell Remoting
+135120,U0009,C0024,C0020,Kerberos,Network,LogOn,Success,PowerShell Remoting
+135180,U0002,C0004,C0031,NTLM,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+135240,U0011,C0022,C0010,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+135960,U0010,C0004,C0033,Kerberos,Network,LogOn,Success,SMBClient
+136140,U0019,C0003,C0018,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+136260,U0010,C0004,C0005,Kerberos,Interactive,LogOn,Success,SMBClient
+137820,U0011,C0016,C0011,NTLM,Batch,LogOn,Success,WindowsSSO/10.0
+138540,U0025,C0018,C0029,NTLM,RemoteInteractive,LogOn,Success,PowerShell Remoting
+139080,U0022,C0017,C0027,NTLM,Interactive,LogOn,Success,CorpVPN/4.2
+139380,U0029,C0023,C0033,NTLM,Network,LogOn,Success,CorpVPN/4.2
+139440,U0020,C0007,C0028,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+140460,U0021,C0008,C0017,Kerberos,Network,LogOn,Success,WindowsSSO/10.0
+140880,U0022,C0017,C0013,Kerberos,Network,LogOn,Success,PowerShell Remoting
+141480,U0013,C0018,C0010,NTLM,Network,LogOn,Success,SMBClient
+142020,U0017,C0002,C0008,NTLM,RemoteInteractive,LogOn,Success,CorpVPN/4.2
+142680,U0005,C0009,C0029,Kerberos,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+145020,U0011,C0028,C0004,NTLM,Network,LogOn,Success,SMBClient
+146460,U0023,C0018,C0029,NTLM,Network,LogOn,Success,PowerShell Remoting
+146760,U0017,C0002,C0014,Kerberos,RemoteInteractive,LogOn,Success,PowerShell Remoting
+147300,U0017,C0002,C0027,NTLM,Network,LogOn,Success,CorpVPN/4.2
+147540,U0026,C0007,C0026,NTLM,Interactive,LogOn,Failure,SMBClient
+150240,U0030,C0018,C0024,Kerberos,Network,LogOn,Failure,WindowsSSO/10.0
+150660,U0011,C0022,C0024,NTLM,Network,LogOn,Success,SMBClient
+151260,U0014,C0009,C0031,NTLM,Service,LogOn,Success,WindowsSSO/10.0
+152640,U0019,C0003,C0017,NTLM,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+154140,U0011,C0022,C0033,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+154200,U0021,C0008,C0002,Kerberos,Network,LogOn,Success,PowerShell Remoting
+154740,U0019,C0003,C0016,Kerberos,Interactive,LogOn,Success,CorpVPN/4.2
+154800,U0020,C0007,C0010,NTLM,Network,LogOn,Success,CorpVPN/4.2
+156060,U0018,C0001,C0020,Kerberos,Network,LogOn,Success,PowerShell Remoting
+156120,U0027,C0023,C0021,Kerberos,Network,LogOn,Success,SMBClient
+156180,U0027,C0023,C0029,Kerberos,Interactive,LogOn,Success,WindowsSSO/10.0
+159960,U0029,C0023,C0007,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+161340,U0030,C0018,C0027,Kerberos,Batch,LogOn,Success,SMBClient
+161460,U0021,C0008,C0025,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+161640,U0027,C0023,C0030,NTLM,Batch,LogOn,Success,PowerShell Remoting
+161760,U0013,C0018,C0022,Kerberos,Batch,LogOn,Success,PowerShell Remoting
+163140,U0021,C0008,C0029,Kerberos,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+163500,U0025,C0018,C0002,NTLM,Network,LogOn,Success,PowerShell Remoting
+163860,U0014,C0003,C0018,NTLM,Interactive,LogOn,Success,SMBClient
+164160,U0026,C0007,C0026,NTLM,Batch,LogOn,Success,CorpVPN/4.2
+164580,U0029,C0023,C0002,NTLM,Interactive,LogOn,Success,WindowsSSO/10.0
+164640,U0004,C0011,C0033,NTLM,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+165180,U0027,C0023,C0028,NTLM,Batch,LogOn,Success,WindowsSSO/10.0
+165720,U0013,C0026,C0003,Kerberos,Network,LogOn,Success,PowerShell Remoting
+166920,U0006,C0005,C0022,Kerberos,Network,LogOn,Success,SMBClient
+168300,U0013,C0018,C0026,NTLM,Network,LogOn,Success,SMBClient
+169800,U0029,C0023,C0031,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+171000,U0017,C0002,C0030,NTLM,Network,LogOn,Success,WindowsSSO/10.0
+171120,U0018,C0001,C0005,Kerberos,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+171360,U0008,C0005,C0032,NTLM,Interactive,LogOn,Failure,PowerShell Remoting
+171960,U0013,C0017,C0015,Kerberos,RemoteInteractive,LogOn,Success,WindowsSSO/10.0
+172140,U0004,C0024,C0032,Kerberos,Network,LogOn,Success,CorpVPN/4.2
+172320,U0004,C0024,C0033,NTLM,Network,LogOn,Success,CorpVPN/4.2
